@@ -1,0 +1,17 @@
+:root { --desk: #f4ede0; --paper: #fffcf5; --ink: #1f2a44; --faded: #5f6579; --wax: #a92f2a; }
+@media (prefers-color-scheme: dark) {
+  :root { --desk: #15161c; --paper: #22242d; --ink: #f1ece0; --faded: #a9adbc; --wax: #e0655a; }
+}
+html[lang="ja"] [data-l="en"], html:not([lang="ja"]) [data-l="ja"] { display: none; }
+body { margin: 0; background: var(--desk); color: var(--ink); font: 16px/1.8 -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; }
+header, main, footer { max-width: 680px; margin: 0 auto; padding: 16px 20px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); text-decoration: none; }
+.brand img { border-radius: 7px; }
+nav a, footer a { margin-right: 14px; }
+main { background: var(--paper); border-radius: 14px; margin-bottom: 12px; }
+h1 { font-family: "Hiragino Mincho ProN", Georgia, serif; line-height: 1.4; }
+h2 { font-size: 1.2rem; margin-top: 2em; }
+a { color: var(--wax); }
+.lead { font-size: 1.1rem; }
+.meta, footer { color: var(--faded); font-size: .9rem; }
